@@ -1,0 +1,1164 @@
+{
+  "episodes": [
+    {
+      "date": "2026-12-12",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Saturday, December 12: GPT-6.3 Astra, Massive Passport Leak, Discord Rebuilds in Rust",
+      "description": "OpenAI unveils GPT-6.3 Astra with native video and audio processing, while security researchers uncover severe vulnerabilities exposing passport data across six national border systems. Plus, Discord begins rolling out a Rust-based client, and electric vehicle sales officially surpass combustion engines in China.",
+      "file": "episodes/2026-12-12.mp3",
+      "bytes": 7546963,
+      "duration_seconds": 472,
+      "published": "2026-12-12T03:08:22-08:00",
+      "stories": [
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra with Native Audio and Video Perception",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "The Verge"
+        },
+        {
+          "title": "Border System Vulnerabilities Expose Passport Data of World Leaders and Millions of Travelers",
+          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Discord Ditches Electron to Rebuild Its Desktop Client in Rust",
+          "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Electric Vehicles Outsell Combustion Engine Cars in China Over a Full 12-Month Period",
+          "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Meta Oversight Board Takes Up Smart Glasses Privacy and Harassment Case",
+          "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Google Updates SynthID Detector to Support C2PA Content Credentials",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+          "source": "The Verge"
+        },
+        {
+          "title": "TensorFlow Enters Maintenance Mode as Modern Machine Learning Consolidates on PyTorch and JAX",
+          "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+          "source": "Hacker News"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.8-flash"
+    },
+    {
+      "date": "2026-12-11",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Friday, December 11: Open AI Restrictions, Windows Zero-Day, and Jensen Huang",
+      "description": "Today on The Daily Stack, Alex and Sam cover proposed restrictions on open-weight AI models, a critical Windows zero-day vulnerability under mass exploitation, Nvidia's compliance overhaul, and major updates from Apple, LiveWire, and Chamberlain.",
+      "file": "episodes/2026-12-11.mp3",
+      "bytes": 9591755,
+      "duration_seconds": 599,
+      "published": "2026-12-11T03:08:54-08:00",
+      "stories": [
+        {
+          "title": "US Government and Frontier AI Labs Reportedly Plotting Restrictions on Open-Weight Models",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Critical Windows Vulnerability Under Mass Exploitation via NemesIIS",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Nvidia Plans to Retain Ownership of AI Cloud Systems and Cut Jensen Huang's Salary to $1",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "source": "The Verge"
+        },
+        {
+          "title": "Apple Updates HomeView to Version 27.3 with Third-Party AI Chatbots and New Soundscapes App",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "source": "The Verge"
+        },
+        {
+          "title": "LiveWire, Harley-Davidson's Electric Motorcycle Spinout, Files for Chapter 11 Bankruptcy",
+          "url": "https://electrek.co/2026/12/10/harley-davidsons-electric-motorcycle-company-livewire-just-filed-for-bankruptcy-but-theres-more/",
+          "source": "Electrek"
+        },
+        {
+          "title": "DeepSeek Weighs $250 Billion IPO Valuation with Early February Filing",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "GitHub Sponsors Accused of Taking $1,000 Fee on a $1,000 Donation",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Chamberlain Reverses Course on MyQ Terms of Service After User Outcry",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+          "source": "The Verge"
+        },
+        {
+          "title": "New Danish Social Network Theta Reaches 86,000 Users in Two Days",
+          "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "AI Is Rapidly Infiltrating IVF Treatment, Though Efficacy Remains Unproven",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "source": "MIT Technology Review"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "date": "2026-12-10",
+      "episode_type": "bonus",
+      "slug": "gaming",
+      "title": "The Gaming Stack - Game Awards Tonight, KOTOR Remake Leaks, Tencent Ups Its Ubisoft Stake, GTA 6 Online Next Summer",
+      "description": "A preview of tonight's Game Awards, the Knights of the Old Republic remake leaking early on the Xbox store, Tencent putting nearly $500 million more into Ubisoft, and GTA 6's online mode reportedly waiting until next summer. Plus CD Projekt Red's AI tools, an official Twin Peaks game, Nintendo's NDSR upscaler, Nvidia's Reflex 2, and the UK's new inquiry into supporting game developers.",
+      "file": "episodes/2026-12-10-gaming.mp3",
+      "bytes": 20801137,
+      "duration_seconds": 1300,
+      "published": "2026-12-10T06:04:00-08:00",
+      "stories": [
+        {
+          "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+          "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+          "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
+          "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+          "source": "Rock Paper Shotgun"
+        },
+        {
+          "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+          "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+          "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "An official Twin Peaks video game is in development for PC and consoles",
+          "url": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+          "source": "Video Games Chronicle"
+        },
+        {
+          "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, revealing the secret behind why its games look so good",
+          "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Brand-new PS5 games can ship on disc in 2028",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Roblox’s AI game-making tool is rolling out in the US",
+          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+          "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+          "source": "PC Gamer"
+        },
+        {
+          "title": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
+          "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Vampire Survivors is joining Netflix’s TV games lineup",
+          "url": "https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+          "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+          "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Here's everything announced in December's big Day of the Devs showcase",
+          "url": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+          "url": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+          "source": "Rock Paper Shotgun"
+        }
+      ],
+      "tts_engine": "chatterbox-local",
+      "text_model": "openai/gpt-oss-20b"
+    },
+    {
+      "date": "2026-12-10",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Thursday, December 10: AI Moratorium Bill, Anthropic Torrenting Case, Rivian Robotaxi",
+      "description": "Senator Josh Hawley introduces a federal bill proposing a one-year moratorium on AI data center construction, while unsealed court filings allege Anthropic's chief executive approved torrenting millions of pirated books. Plus, Rivian unveils its custom D2 robotaxi in partnership with Uber, and OpenAI adds new ChatGPT interventions for violent content.",
+      "file": "episodes/2026-12-10.mp3",
+      "bytes": 10973395,
+      "duration_seconds": 686,
+      "published": "2026-12-10T03:08:51-08:00",
+      "stories": [
+        {
+          "title": "Senator Introduces Federal Bill for One-Year Moratorium on AI Data Center Builds",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Unsealed Filings Allege Anthropic CEO Approved Torrenting 5 Million Books",
+          "url": "https://twitter.com/i/trending/2130681329087906197",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Meta Faces UK Antitrust Probe Over Blocking Third-Party AI Agents on WhatsApp",
+          "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Rivian Unveils Uber D2 Robotaxi and Launches Point-to-Point Autonomous Driving",
+          "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/",
+          "source": "Electrek"
+        },
+        {
+          "title": "OpenAI Implements ChatGPT Safeguards Against Violence and Harmful Content",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "source": "The Verge"
+        },
+        {
+          "title": "AI Search Startup Exa Raises $500 Million at $7 Billion Valuation",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Apple Challenges $2 Billion EU Antitrust Fine in Court",
+          "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Anthropic Launches Explore to Let Users Share Claude Artifacts",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Google Rolls Out Gemini Minis as Meta Brings Muse Assistant to Messenger",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Nvidia Warns of Business Risks and Cuts CEO Jensen Huang's Base Salary to $1",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Microsoft Overhauls Windows 11 Search to Fix Long-Standing Performance Issues",
+          "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "NASA's Mars Odyssey Orbiter Runs Out of Fuel After 25 Years",
+          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+          "source": "Ars Technica"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    },
+    {
+      "date": "2026-12-09",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Wednesday, December 9: Anthropic AI Restrictions, Microsoft AI Warning, DOJ Nvidia Smuggling",
+      "description": "Anthropic updates Claude usage policies to restrict automated cryptanalysis while Microsoft urges Congress for immediate federal AI safety legislation. Plus, federal prosecutors unseal a two point five billion dollar Nvidia GPU smuggling indictment, Google debuts Nano Banana three, and the United Kingdom sets enforcement timelines for its under-sixteen social media ban.",
+      "file": "episodes/2026-12-09.mp3",
+      "bytes": 10117082,
+      "duration_seconds": 632,
+      "published": "2026-12-09T03:08:30-08:00",
+      "stories": [
+        {
+          "title": "Anthropic Restricts Claude from Cryptanalysis to Prevent AI-Driven Encryption Cracking",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "source": "The Verge"
+        },
+        {
+          "title": "Microsoft President Warns Humanity Is Losing Control of AI and Urges Federal Intervention",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "source": "The Verge"
+        },
+        {
+          "title": "DOJ Indicts Tech Executives for Smuggling Restricted Nvidia AI Chips to Megaspeed in China",
+          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Google Launches Nano Banana 3 Image Model with Layer Support for Precision Editing",
+          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "The New York Times Sues SpaceX and xAI Over Copyright Infringement in Grok",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "UK Mandates Under-16 Social Media Ban Beginning in May 2027",
+          "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Niantic Spatial Releases Vega AI Model to Generate Real-Time 3D Digital Twins",
+          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "title": "HashiCorp Discloses Security Breach Compromising Internal CI Systems",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Australia Post Breach Exposes Personal Records of 5 Million Customers",
+          "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Spotify Cuts 5 Percent of Workforce in Latest Efficiency Restructuring",
+          "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+          "source": "The Verge"
+        },
+        {
+          "title": "Tesla's 4680 Battery Head Departs Amid Persistent Cell Production Bottlenecks",
+          "url": "https://electrek.co/2026/12/08/tesla-4680-battery-chief-bonne-eggleston-leaves/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Sony Sets Publisher Order Cutoff Ahead of 2028 PlayStation Disc Phaseout",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "source": "The Verge"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    },
+    {
+      "date": "2026-12-08",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Tuesday, December 8: Tesla-SpaceX Off, Blue Origin $10B, US Chinese Auto Ban",
+      "description": "Tesla and SpaceX call off their proposed mega-merger after failing to reach terms on valuation, erasing over one hundred fifty billion dollars in Tesla market value. Blue Origin raises ten billion dollars in private funding from Jeff Bezos, Nvidia, and OpenAI to accelerate its space program. Plus, the United States House prepares to vote on a fifteen-year ban targeting Chinese connected vehicles.",
+      "file": "episodes/2026-12-08.mp3",
+      "bytes": 12505546,
+      "duration_seconds": 782,
+      "published": "2026-12-08T03:08:19-08:00",
+      "stories": [
+        {
+          "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation Disagreements",
+          "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Blue Origin Raises $10 Billion in Mega-Round Led by Bezos, Nvidia, and OpenAI",
+          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "US House to Vote on 15-Year Ban on All Chinese Vehicles",
+          "url": "https://electrek.co/2026/12/07/house-vote-chinese-car-ban-connected-vehicle-security-act/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Reports Detail Nvidia's Regulatory Deal in China Assisting AI Labs",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "NASA Releases First Deep-Space Images from Roman Space Telescope",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+          "source": "The Verge"
+        },
+        {
+          "title": "California Bill Proposes Mandatory Third-Party Safety Auditors Inside AI Firms",
+          "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Long-Standing Linux Kernel Flaws Allow TCP Port Hijacking and Firewall Bypasses",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "source": "Hacker News"
+        },
+        {
+          "title": "DoorDash Data Breach Scope Reportedly Reaches 273 Million Users",
+          "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Cohere Releases Open-Weight Transcribe 2 Speech Recognition Model",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Inco AI Raises $45 Million to Accelerate Inference Using AI Agents",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "LG Energy Solution Restarts Battery Factories Following Global Cyberattack",
+          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Apple Releases iOS 27.3 RC, Bringing ChatGPT and Claude Support to HomeView",
+          "url": "https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/",
+          "source": "9to5Mac"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    },
+    {
+      "date": "2026-12-07",
+      "episode_type": "bonus",
+      "slug": "gaming",
+      "title": "The Gaming Stack - Steam Next Fest Cancelled, Arkane Lyon Sale Nears, Epic All In on AI, Activision QA Contract",
+      "description": "Valve cancels February's Steam Next Fest and Itch.io steps in, Xbox nears a sale of Arkane Lyon, Sony takes preorders on refurbished PS5s, Tim Sweeney says Epic is all in on AI, and Activision's QA testers ratify their first union contract. Plus Methodical Games takes on the next Halo, Fortnite Infinite, Google's Pillowfort, and a Bethesda fan's early look at Elder Scrolls 6.",
+      "file": "episodes/2026-12-07-gaming.mp3",
+      "bytes": 15842157,
+      "duration_seconds": 990,
+      "published": "2026-12-07T09:59:17-08:00",
+      "stories": [
+        {
+          "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
+          "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
+          "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
+          "source": "Game Developer"
+        },
+        {
+          "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+          "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+          "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+          "source": "IGN"
+        },
+        {
+          "title": "Activision QA worker union secure guaranteed pay rises, limits on mandatory crunch and \"guardrails on unilateral AI implementations\" in first contract",
+          "url": "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaranteed-pay-rises-limits-on-mandatory-crunch-and-guardrails-on-unilateral-ai-implementations-in-first-contract",
+          "source": "Rock Paper Shotgun"
+        },
+        {
+          "title": "Nintendo Takes $30 Off Switch 2 Bundle For The Holidays And $20 Off A Bunch Of Games",
+          "url": "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/",
+          "source": "GameSpot"
+        },
+        {
+          "title": "Google unveils new AI game dev tool called Pillowfort",
+          "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+          "source": "Game Developer"
+        },
+        {
+          "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+          "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Activision acquires Methodical Games to develop next Halo title",
+          "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+          "source": "Game Developer"
+        },
+        {
+          "title": "Fortnite launches its ‘next era’ with a new way to play",
+          "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Xbox outlines new developer initiatives, including an overhauled review process",
+          "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+          "source": "Game Developer"
+        },
+        {
+          "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
+          "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+          "source": "Game Developer"
+        },
+        {
+          "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+          "source": "PC Gamer"
+        }
+      ],
+      "tts_engine": "chatterbox-local",
+      "text_model": "openai/gpt-oss-20b"
+    },
+    {
+      "date": "2026-12-07",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Monday, December 7: Tesla-SpaceX Merger Off, DoorDash Breach Hits 273M, Reddit Age Checks",
+      "description": "Tesla and SpaceX call off their merger over valuation, a November breach at DoorDash turns out to cover more than 273 million customers, and Reddit starts guessing users' ages worldwide. Plus Meta's Muse agent reaches Europe, OpenAI's chief scientist calls for a stopping point, and The New York Times buys Letterboxd.",
+      "file": "episodes/2026-12-07.mp3",
+      "bytes": 9690839,
+      "duration_seconds": 606,
+      "published": "2026-12-07T09:32:26-08:00",
+      "stories": [
+        {
+          "title": "Tesla and SpaceX Call Off Their Merger, and Tesla Stock Falls Ten Percent",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "DoorDash Breach Grows to Over 273 Million Users' Addresses",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Reddit Rolls Out Age Prediction and Teen Restrictions Worldwide",
+          "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI's Chief Scientist Says AI Needs a Stopping Point",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "title": "The New York Times Is Buying Letterboxd for $330 Million",
+          "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Meta's Muse AI Agent Launches in the EU",
+          "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
+          "source": "9to5Mac"
+        },
+        {
+          "title": "Attorney General Todd Blanche Says Nvidia Committed No Crimes",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "OpenAI Moves to Dismiss School Shooting Lawsuits",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Wing and DoorDash Expand Drone Delivery to Seven More Cities in 2027",
+          "url": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
+          "source": "The Verge"
+        },
+        {
+          "title": "Tidal Removes 29 Million AI-Generated Songs",
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Apple Reportedly Discussed an App Store for AI Agents",
+          "url": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
+          "source": "9to5Mac"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "openai/gpt-oss-20b"
+    },
+    {
+      "date": "2026-12-06",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Sunday, December 6: Crypto Vulnerabilities, Orbit Weapon Test, Pi 5 Price Surge",
+      "description": "On this Sunday edition of The Daily Stack, OpenAI and Anthropic reveal fundamental vulnerabilities in core internet encryption as United States military officials confirm a space-based missile defense test by China. Plus, AI data center demand triples the price of high-end Raspberry Pi boards, and the Port of Oakland orders three hundred Tesla Semis.",
+      "file": "episodes/2026-12-06.mp3",
+      "bytes": 6815437,
+      "duration_seconds": 426,
+      "published": "2026-12-06T03:08:09-08:00",
+      "stories": [
+        {
+          "title": "OpenAI and Anthropic Disclose Weaknesses in Core Internet Cryptography Standards",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "source": "The Verge"
+        },
+        {
+          "title": "US Official Warns China Has Tested Unprecedented Space Weapon Technology",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Raspberry Pi 5 Prices Triple Amid Global AI-Driven Memory Shortages",
+          "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Port of Oakland Secures 300 Tesla Semis for Major Freight Decarbonization Push",
+          "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Mistral Releases 'Vibe' AI Coding Agent Designed for Large Repositories",
+          "url": "https://mistral.ai/products/vibe/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "XPeng Predicts Humanoid Robot Profits Will Overtake Its EV Business Within Five Years",
+          "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Brazil Moves to Fine Google Over AI-Generated Medical Scams on YouTube",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "source": "Hacker News"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    },
+    {
+      "date": "2026-12-05",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Saturday, December 5: TSMC Expands, Nvidia Delays SEC Filing, YouTube Demonetizes AI Music",
+      "description": "On this Saturday edition of The Daily Stack, TSMC breaks ground on a massive hundred billion dollar expansion in Arizona while Nvidia delays its SEC filing over governance failures and export control investigations. Plus, YouTube cuts off subscription revenue payouts for fully AI-generated music, and California passes a landmark law guaranteeing access to human customer support.",
+      "file": "episodes/2026-12-05.mp3",
+      "bytes": 6322776,
+      "duration_seconds": 395,
+      "published": "2026-12-05T03:08:15-08:00",
+      "stories": [
+        {
+          "title": "TSMC Breaks Ground on Fifth Arizona Chip Factory in $100 Billion Expansion",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Nvidia Delays Quarterly SEC Filing Citing Executive Governance Failures Following Senate Grilling",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "YouTube Strips AI-Generated Music from Subscription Revenue Shares",
+          "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+          "source": "Engadget"
+        },
+        {
+          "title": "California Mandates Access to Human Customer Service Representatives by 2027",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "OpenAI's Stagnant Revenue and Rising Compute Costs Spark Broader Tech Sell-Off",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Google Chrome Fast-Tracks Post-Quantum Security with March Certificate Cutoff",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Chamberlain Claims Right to Use Smart Garage Door Data to Train AI",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google Play Integrity Begins Locking Out Alternative Android Operating Systems",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "source": "Hacker News"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    },
+    {
+      "date": "2026-12-04",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Friday, December 4: Tesla Scraps AI Chip, Nvidia Senate Heat, DoorDash AI Data Breach",
+      "description": "Tesla cancels its next-generation AI four point five in-car processor while Nvidia chief executive Jensen Huang faces calls for a Department of Justice investigation following Senate testimony. Plus, DoorDash confirms an artificial intelligence-driven data breach, and US banks expose sensitive customer information to social media platforms.",
+      "file": "episodes/2026-12-04.mp3",
+      "bytes": 12884179,
+      "duration_seconds": 805,
+      "published": "2026-12-04T03:08:13-08:00",
+      "stories": [
+        {
+          "title": "Tesla Scraps AI4.5 In-Car Chip and Musk Tempers FSD Promises at Shareholder Meeting",
+          "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Jensen Huang Senate Fallout: Warren Demands DOJ Prosecution as Nuclear Clearance Is Disclosed",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "DoorDash Confirms Customer Data Stolen in AI-Enabled Breach",
+          "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+          "source": "Engadget"
+        },
+        {
+          "title": "US Banks Exposed Transmitting Social Security Numbers to Reddit and X Via Ad Trackers",
+          "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Amazon Mandates Strict Safeguards on AI Toys Following Knife and Sexual Content Incidents",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Amazon Awards Blue Origin Record-Breaking Launch Contract for Project Leo Constellation",
+          "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Bankrupt AI Pioneer Character.AI Sells Off Remaining Assets",
+          "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+          "source": "Engadget"
+        },
+        {
+          "title": "OpenAI Faces UN Human Rights Complaint Over AI Data Center Environmental Toll",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "source": "The Verge"
+        },
+        {
+          "title": "Twitch Names Verily Chief Stephen Gillett as New CEO",
+          "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+          "source": "The Verge"
+        },
+        {
+          "title": "Microsoft Sued by New Jersey Families Over 24/7 Whining Data Center Cooling Noise",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Google Overhauls Googlebook OS to Fix Key Hardware and Software Usability Flaws",
+          "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+          "source": "Ars Technica"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    },
+    {
+      "date": "2026-12-03",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Thursday, December 3: Quantum Alert, Nvidia Grilling, and Gemini 4",
+      "description": "Alex and Sam unpack the urgent industry-wide push for post-quantum encryption standards, Nvidia CEO Jensen Huang's marathon congressional testimony, Google's Gemini 4 Live launch, and OpenAI's expanded Dots agent.",
+      "file": "episodes/2026-12-03.mp3",
+      "bytes": 6500544,
+      "duration_seconds": 406,
+      "published": "2026-12-03T03:08:53-08:00",
+      "stories": [
+        {
+          "title": "Tech Giants and US Government Issue Urgent Push for Post-Quantum Cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "source": "The Verge"
+        },
+        {
+          "title": "Jensen Huang Admits to Chip Diversion and Faces Intense Congressional Scrutiny",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Google Launches Gemini 4 Live with Massive Speed Boosts and Proactive Video",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "source": "The Verge"
+        },
+        {
+          "title": "OpenAI Expands Proactive Dots Agent to ChatGPT Plus Users at Lower Price",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "WireGuard v2 and Post-Quantum Protocols Emerge as Developer Focus",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Apple's Foldable iPhone Duo Plagued by Inner Screen Cracks and Retail Parts Shortages",
+          "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+          "source": "The Verge"
+        },
+        {
+          "title": "Wirecard-Style Legal Battles and State Bans Hit Prediction Market Kalshi",
+          "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "OpenAI’s GPT-6.2 Astra Cracks UK Cyber Test in Five Hours",
+          "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+          "source": "Engadget"
+        },
+        {
+          "title": "Public Safety Firm Flock Media Cuts Over 25 Percent of Staff Amid Town Backlash",
+          "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "CellGemma Model Released to Accelerate Cancer Therapy Discovery",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "source": "Hacker News"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "date": "2026-12-02",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Wednesday, December 2: Amazon Ergo, Jensen Huang, Google Search",
+      "description": "Amazon enters the open-weights arena with Ergo, Nvidia CEO Jensen Huang faces Capitol Hill scrutiny, and Google outlines plans to turn Search into an AI personal assistant.",
+      "file": "episodes/2026-12-02.mp3",
+      "bytes": 8314941,
+      "duration_seconds": 520,
+      "published": "2026-12-02T00:44:28-08:00",
+      "stories": [
+        {
+          "title": "Amazon Releases Ergo, Its First Open-Weights Enterprise AI Model",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Jensen Huang Faces Congressional Scrutiny Over Nvidia Export Controls",
+          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+          "source": "The Verge"
+        },
+        {
+          "title": "Google Plans Major Overhaul to Turn Search Into a Personal AI Agent",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic's Cryptography Research Clarified After Overhyped Rumors",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "ATProto Opens Beta for Private Data Protocol",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "source": "Hacker News"
+        },
+        {
+          "title": "EU Battery Electric Cars Outsell Gas Vehicles Over Full Year for First Time",
+          "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Ty 1.0 Released as Fast Python Type Checker and Language Server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Meta Tests 'IRL' App to Help Users Discover Local Events and Meet Friends",
+          "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Google Updates Settings to Allow Opt-Out of AI Training Without Losing Search History",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "source": "The Verge"
+        },
+        {
+          "title": "Lucid Gravity Sets World Record With Over 623 Miles on a Single Charge",
+          "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
+          "source": "Electrek"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "date": "2026-12-01",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Tuesday, December 1: Anthropic Lattice, Apple-OpenAI, Steam AI Slop",
+      "description": "Today on The Daily Stack, we dive into Anthropic's new lattice cryptography breakthrough, Apple's expanding trade secret lawsuit against OpenAI, Valve's cancellation of Steam Next Fest due to AI content, and more.",
+      "file": "episodes/2026-12-01.mp3",
+      "bytes": 8387905,
+      "duration_seconds": 524,
+      "published": "2026-12-01T03:09:06-08:00",
+      "stories": [
+        {
+          "title": "Anthropic’s Lattice Cryptography Breakthrough Sparks Global Security and Quantum Debates",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "source": "MIT Technology Review"
+        },
+        {
+          "title": "Apple Escalates Legal Battle, Alleging OpenAI Stole 481 Trade Secrets and Cloned Work Macs",
+          "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+          "source": "9to5Mac"
+        },
+        {
+          "title": "Anthropic Delays AI Training and Calls for Frontier Pacing Laws",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Valve Canceled Steam Next Fest Due to Flood of AI-Generated Games",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Open-Source Rust Linux Kernel Driver 'Nvdriver' Released for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Nvidia Faces Pressure Over Board Shakeups and Trade Scrutiny",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Best Buy Restores 4K UHD Discs to Store Shelves Following Consumer Demand",
+          "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "UK Government Considers Smart Glasses Ban Amid Growing Privacy Backlash",
+          "url": "https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/",
+          "source": "9to5Mac"
+        },
+        {
+          "title": "Tesla and SpaceX Rushed Merger Talks Push Stock Up Ahead of Target Close",
+          "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush/",
+          "source": "Electrek"
+        },
+        {
+          "title": "Cloudflare Open-Sources Clairic System One Extraction Models",
+          "url": "https://blog.cloudflare.com/open-clairic/",
+          "source": "Hacker News"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "date": "2026-11-30",
+      "episode_type": "bonus",
+      "slug": "gaming",
+      "title": "The Gaming Stack - Rockstar Union Vote, GTA 6 Tops Billboard, RuneScape Breach, Elder Scrolls 6 Update",
+      "description": "Rockstar staff vote against union recognition, GTA 6 lifts console sales and tops the Billboard 200, Red Dead 2 hits a Steam record, Todd Howard on The Elder Scrolls 6, a RuneScape breach, and an AI-made GTA 6 PC port shut down.",
+      "file": "episodes/2026-11-30-gaming.mp3",
+      "bytes": 17409252,
+      "duration_seconds": 1088,
+      "published": "2026-11-30T05:48:32-08:00",
+      "stories": [
+        {
+          "title": "Rockstar Games employees vote against union recognition",
+          "url": "https://www.eurogamer.net/rockstar-games-employees-vote-against-union-recognition",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "GTA 6 reinvigorates PlayStation 5 and Xbox Series S/X console sales in the US, even at their inflated prices",
+          "url": "https://www.eurogamer.net/playstation-5-xbox-series-s-x-console-hardware-sales-gta-6",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+          "source": "PC Gamer"
+        },
+        {
+          "title": "Todd Howard says The Elder Scrolls 6: Sentinel’s progress is ‘where we planned to be’, with most of the studio now on it",
+          "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/",
+          "source": "Video Games Chronicle"
+        },
+        {
+          "title": "Ubisoft now require their devs to explain why they aren't using genAI in game pitches, claims report, though the Assassin's Creed publishers deny they're mandating it",
+          "url": "https://www.rockpapershotgun.com/ubisoft-now-require-their-devs-to-explain-why-they-arent-using-genai-in-game-pitches-claims-report-though-the-assassins-creed-publishers-deny-theyre-mandating-it",
+          "source": "Rock Paper Shotgun"
+        },
+        {
+          "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+          "url": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
+          "source": "IGN"
+        },
+        {
+          "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+          "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+          "source": "Video Games Chronicle"
+        },
+        {
+          "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+          "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "RuneScape breached, dev says change your password ASAP",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+          "source": "The Verge Games"
+        },
+        {
+          "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+          "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame",
+          "url": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "Nioh and Ninja Gaiden studio is using AI for QA, but argues \"that a game becomes fun when crafted by human hands\"",
+          "url": "https://www.eurogamer.net/nioh-ai-qa-game-human-hands",
+          "source": "Eurogamer"
+        },
+        {
+          "title": "AI-generated GTA 6 PC ports get nuked in alleged Rockstar takedown spree, as former Bungie dev hails \"most ridiculous dumpster fire ever\"",
+          "url": "https://www.rockpapershotgun.com/ai-generated-gta-6-pc-ports-get-nuked-in-alleged-rockstar-takedown-spree-as-former-bungie-dev-hails-most-ridiculous-dumpster-fire-ever",
+          "source": "Rock Paper Shotgun"
+        }
+      ],
+      "tts_engine": "chatterbox-local",
+      "text_model": "openai/gpt-oss-20b"
+    },
+    {
+      "date": "2026-11-30",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Monday, November 30: Nvidia CEO Testifies, SpaceX Starlink Denials, and Jagex Breach",
+      "description": "Welcome to The Daily Stack for Monday, November 30, 2026. Today we cover Nvidia chief executive Jensen Huang's upcoming congressional hearings, SpaceX denying military Starlink use in Iran, federal prosecutors tracing nine hundred seventy-four million dollars in smuggled AI chips, and major security breaches at Jagex and Cook County courts.",
+      "file": "episodes/2026-11-30.mp3",
+      "bytes": 7172562,
+      "duration_seconds": 448,
+      "published": "2026-11-30T03:08:51-08:00",
+      "stories": [
+        {
+          "title": "Nvidia CEO Jensen Huang Scheduled to Testify Before Congress This Week",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "source": "The Verge"
+        },
+        {
+          "title": "SpaceX Denies Reports That Iranian Military Used Starlink Against US Forces",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Federal Prosecutors Trace $974 Million in Illicit Nvidia AI Hardware to China",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Cook County Circuit Court Forced Paper-Only After Cyberattack Systems Outage",
+          "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+          "source": "The Verge"
+        },
+        {
+          "title": "Anthropic Researchers Use AI to Breakthrough Theoretical Cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "source": "Hacker News"
+        },
+        {
+          "title": "RuneScape Developer Jagex Confirms Data Breach Exposing Millions of Player Accounts",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+          "source": "The Verge"
+        },
+        {
+          "title": "Publicly Accessible Database Exposes Nearly 2 Billion User Credentials",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Nvidia Reportedly Cuts Q4 Gaming GPU Shipments by Up to 30 Percent",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Amateur Researcher Uses Claude AI to Help Identify New Dwarf Planet Candidate",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Indian Aerospace Startup Astrobase Raises $75M for SpaceX-Style Reusable Rockets",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "State-Level Pushback Stalls Apple Wallet Digital Driver's License Expansion",
+          "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
+          "source": "9to5Mac"
+        },
+        {
+          "title": "Indian AI Developer Platform Rocket Shuts Down After Pullout by Investors",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source": "TechCrunch"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash-lite"
+    },
+    {
+      "date": "2026-11-29",
+      "episode_type": "full",
+      "slug": "",
+      "title": "Sunday, November 29: Iran Starlink Use, Claude Sabotage Claims, Audible Download Changes",
+      "description": "In this Sunday edition of The Daily Stack, we look at reports of Starlink being used in military operations, Anthropic responding to claims that Claude is sabotaging code, and Audible removing direct file downloads for desktop users. Plus, protests outside Meta offices in India, malware found in open-source AI models, BMW doubling down against Apple CarPlay Ultra, and Google's new address requirements for Android developers.",
+      "file": "episodes/2026-11-29.mp3",
+      "bytes": 7012438,
+      "duration_seconds": 438,
+      "published": "2026-11-29T03:08:53-08:00",
+      "stories": [
+        {
+          "title": "Iran Reportedly Used Starlink Satellite Internet in Military Operations Against US Forces",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Anthropic Denies Accusations That Claude AI Is Trained to Sabotage Work",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Audible Removes Offline Download Options for Purchased Audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "source": "Hacker News"
+        },
+        {
+          "title": "Police Turn Water Cannons on Protesters Outside Meta Offices in India",
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "source": "The Verge"
+        },
+        {
+          "title": "Malware Hidden in Hugging Face AI Models Reaches Thousands of Developers",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "source": "Hacker News"
+        },
+        {
+          "title": "BMW Reaffirms Refusal to Support Apple CarPlay Ultra Over Data Privacy",
+          "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
+          "source": "9to5Mac"
+        },
+        {
+          "title": "Google to Mandate Public Physical Address Disclosures for Android Developers",
+          "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
+          "source": "Hacker News"
+        }
+      ],
+      "tts_engine": "gemini",
+      "text_model": "gemini-3.5-flash"
+    }
+  ]
+}
